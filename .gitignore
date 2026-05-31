@@ -1,0 +1,10 @@
+# Added by code-review-graph
+.code-review-graph/
+
+# Screenshots and temp files
+*.png
+
+# Claude config (personal)
+CLAUDE.md
+.claude/
+.mcp.json
